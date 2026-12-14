@@ -73,7 +73,14 @@ py main.py
 
 ## Screenshots
 
-Screenshots of the application will be added here.
+### Main Menu
+![Main Menu](screenshots/main-menu.png)
+
+### View Expenses
+![View Expenses](screenshots/view-expenses.png)
+
+### Monthly Summary
+![Monthly Summary](screenshots/monthly-summary.png)
 
 ## Learning Outcomes
 
