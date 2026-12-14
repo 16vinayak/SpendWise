@@ -1,0 +1,11 @@
+# Personal expense data
+spendwise_data.json
+spendwise_expenses.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env
